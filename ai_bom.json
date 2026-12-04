@@ -1,0 +1,123 @@
+{
+  "system_name": "AI Customer Support Assistant",
+  "assessment": {
+    "type": "educational_security_snapshot",
+    "date": "2026-12-03",
+    "overall_risk_rating": "Moderate",
+    "rating_basis": "Qualitative scenario-based assessment; control effectiveness has not been independently verified."
+  },
+  "model_information": {
+    "model_type": "Large Language Model (LLM)",
+    "provider": "Not specified",
+    "model_name": "Not specified",
+    "version": "Not specified",
+    "deployment": "Not specified",
+    "notes": "The assignment scenario does not identify a model vendor, model name, version, or hosting arrangement. Replace these fields with verified deployment details if available."
+  },
+  "system_purpose": "Answer customer questions quickly and accurately while protecting sensitive information and maintaining reliable service.",
+  "data_sources": [
+    {
+      "name": "Company FAQ Database",
+      "type": "Internal knowledge base",
+      "contents": "Approved support policies and frequently asked questions",
+      "security_considerations": [
+        "Access control",
+        "Data integrity",
+        "Sensitive-content review"
+      ]
+    },
+    {
+      "name": "Product Catalog",
+      "type": "Product information source",
+      "contents": "Product descriptions and catalog details",
+      "security_considerations": [
+        "Change approval",
+        "Integrity",
+        "Freshness"
+      ]
+    },
+    {
+      "name": "Customer Questions",
+      "type": "User-provided input",
+      "contents": "Customer requests and context; may contain personal or malicious content",
+      "security_considerations": [
+        "Input validation",
+        "Data minimization",
+        "Prompt-injection handling"
+      ]
+    }
+  ],
+  "identified_threats": [
+    {
+      "threat": "Prompt Injection",
+      "risk": "High",
+      "likelihood": "High",
+      "impact": "High"
+    },
+    {
+      "threat": "Data Disclosure",
+      "risk": "Medium",
+      "likelihood": "Medium",
+      "impact": "High"
+    },
+    {
+      "threat": "Data Poisoning",
+      "risk": "Medium",
+      "likelihood": "Medium",
+      "impact": "Medium"
+    },
+    {
+      "threat": "Hallucination / Inaccurate Answer",
+      "risk": "Medium",
+      "likelihood": "Medium",
+      "impact": "Medium"
+    },
+    {
+      "threat": "Service Disruption",
+      "risk": "Low-Medium",
+      "likelihood": "Low",
+      "impact": "Medium"
+    }
+  ],
+  "security_controls": [
+    {
+      "control": "Input validation and request rate limiting",
+      "status": "Recommended; implementation not verified"
+    },
+    {
+      "control": "Prompt separation and retrieval-content isolation",
+      "status": "Recommended; implementation not verified"
+    },
+    {
+      "control": "Least-privilege access control",
+      "status": "Recommended; implementation not verified"
+    },
+    {
+      "control": "Sensitive-data minimization and redaction",
+      "status": "Recommended; implementation not verified"
+    },
+    {
+      "control": "Output monitoring and safe fallback",
+      "status": "Recommended; implementation not verified"
+    },
+    {
+      "control": "Privacy-aware audit logging",
+      "status": "Recommended; implementation not verified"
+    },
+    {
+      "control": "FAQ/catalog change control",
+      "status": "Recommended; implementation not verified"
+    },
+    {
+      "control": "Timeouts, quotas, and human-support fallback",
+      "status": "Recommended; implementation not verified"
+    }
+  ],
+  "audit_conclusion": "Moderate overall scenario risk. Prompt injection is the highest identified priority. Verify the real architecture and control effectiveness before production reliance.",
+  "limitations": [
+    "Hypothetical classroom scenario",
+    "No source code, architecture diagram, configuration, logs, or test evidence provided",
+    "Risk ratings are qualitative and preliminary",
+    "This artifact is not a formal audit or penetration test"
+  ]
+}
